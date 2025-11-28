@@ -1,0 +1,66 @@
+#container{
+    background: #020101;
+    color: white;
+    height: 100vh;
+    font-family: 'Press Start 2P';
+
+}
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.between{
+    text-align: end;
+}
+h1{
+    text-align: center;
+}
+button{
+    padding: 10px;
+}
+.boit{
+    
+    background: white;
+    color: #020101;
+    text-align: center;
+    width: 100px;
+    height: 100px;
+    display: flex;
+   margin-left: 45%;
+
+    
+}
+#span{
+    font-size: x-large;
+    font-weight: bold;
+    margin: 40px;
+   
+    
+}
+hr{
+z-index: -1;   
+position: absolute;
+top: 50%;
+}
+.numbre{
+    
+    border: 2px solid white;
+    background-color: white;
+    padding: 20px;
+    color: black;
+    font-size: large;
+
+}
+main{
+    justify-content: space-between;
+    display: flex;
+}
+input[type="button"] {
+    margin: 20px;
+    color: red;
+}
+#erreur{
+    color: red;
+}
